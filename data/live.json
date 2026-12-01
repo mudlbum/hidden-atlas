@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-30T16:55:37.165Z",
-  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T23:53:03.283Z",
+  "date": "2026-12-01",
   "rotation": {
     "places": [
-      "gasadalur",
-      "senja",
-      "curonian"
+      "savaii",
+      "bale",
+      "kotohira"
     ],
-    "tip": "soloeat",
-    "eat": "potatonaxos"
+    "tip": "packcube",
+    "eat": "kaymak"
   },
   "counts": {
     "places": 87,
@@ -17,10 +17,10 @@
   },
   "feed": [
     {
-      "title": "Chasing Auroras in Northern Alberta",
-      "link": "https://www.atlasobscura.com/articles/chasing-auroras-in-northern-alberta",
-      "date": "Mon, 30 Nov 2026 10:49:00 -0500",
-      "summary": "They descend in curtains of green and luminescent blue, the auroras of my youth. They ripple and flow, dissolve and then reappear, undulating across night skies. I was born and raised in Northern Alberta, in the historic fur-trading hamlet of Fort Vermilion, c",
+      "title": "The Roxy Theater in Muskogee, Oklahoma",
+      "link": "https://www.atlasobscura.com/places/the-roxy-theater-muskogee",
+      "date": "Tue, 01 Dec 2026 16:00:00 -0500",
+      "summary": "Step back into classic Americana at the Roxy Theater, one of downtown Muskogee, Oklahoma's most beloved landmarks. Originally opening it's doors in 1948 as a movie house, this charming venue has been lovingly restored and reinvented as a vibrant multi-purpose ",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -28,10 +28,10 @@
       }
     },
     {
-      "title": "The Witch of Hadley’s Gravesite in Hadley, Massachusetts",
-      "link": "https://www.atlasobscura.com/places/the-witch-of-hadleys-gravesite",
-      "date": "Mon, 30 Nov 2026 10:00:00 -0500",
-      "summary": "Mary “Molly” Webster and her husband, William, lived on Cemetery Road, right behind 29 West Street, across from what had been the town pound. The home in which they lived, referred to as the “town house”, was built on common land in 1679 and was used to house ",
+      "title": "Église du Graal (Church of the Grail) in Tréhorenteuc, France",
+      "link": "https://www.atlasobscura.com/places/eglise-du-graal-church-of-the-grail",
+      "date": "Tue, 01 Dec 2026 14:00:00 -0500",
+      "summary": "When Abbé Henri Gillard became rector of Tréhorenteuc in 1942, he set out to revive his parish by turning its small church into a place of art and reflection. Over twenty years, he designed every window, painting and mosaic himself, blending Christian symbolis",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -39,10 +39,10 @@
       }
     },
     {
-      "title": "Bigfoot Footprint Records Released: Here’s What We Know",
-      "link": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
-      "date": "Sun, 29 Nov 2026 11:21:00 -0500",
-      "summary": "In what may be the weightiest Bigfoot news of 2026, we learned last week about the release of several government documents with cryptid claims. The most significant are two U.S. Forest Service documents focused on a series of suspiciously large footprints repo",
+      "title": "13 Retro Diners Serving Up Classic Americana",
+      "link": "https://www.atlasobscura.com/articles/retro-diners-classic-americana",
+      "date": "Tue, 01 Dec 2026 13:45:00 -0500",
+      "summary": "Few things in life are as reliable as diner food. Whether it’s the crack of dawn halfway through a long road trip or midafternoon the day after a bender, hard-scrambled eggs with greasy hash browns and a big mug of drip coffee will never not hit the spot. And ",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -50,10 +50,10 @@
       }
     },
     {
-      "title": "Hockanum School House in Hadley, Massachusetts",
-      "link": "https://www.atlasobscura.com/places/hockanum-school-house",
-      "date": "Wed, 25 Nov 2026 16:00:00 -0500",
-      "summary": "Built in 1840, this one-room School House served as the educational center for all of the first to eighth grade children in the Hockanum area, later serving only up to sixth grade. This was one of several school houses serving small neighborhood communities ar",
+      "title": "Fontaine de Barenton in Paimpont, France",
+      "link": "https://www.atlasobscura.com/places/fontaine-de-barenton",
+      "date": "Tue, 01 Dec 2026 12:00:00 -0500",
+      "summary": "Around 1160, the Norman poet Wace described a fountain in the forest of Brocéliande: hunters would scoop up its water and splash it onto a nearby stone slab to make it rain. Wace was curious enough to make the trip himself. He found no marvel, no fairy, no sto",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -61,14 +61,25 @@
       }
     },
     {
-      "title": "The Hidden Spiegeltent in Chicago, Illinois",
-      "link": "https://www.atlasobscura.com/places/the-hidden-spiegeltent",
-      "date": "Wed, 25 Nov 2026 14:00:00 -0500",
-      "summary": "Spiegeltents were made to travel. These round wooden dance halls, lined with mirrors and stained glass, went from fair to fair. They went up fast and came down fast. The one on Randolph Street is not going anywhere. It was built indoors, on the 14th floor of a",
+      "title": "Cairns of the Fontaine de Jouvence in Paimpont, France",
+      "link": "https://www.atlasobscura.com/places/cairns-of-the-fontaine-de-jouvence",
+      "date": "Tue, 01 Dec 2026 10:00:00 -0500",
+      "summary": "In a clearing on the edge of the forest of Brocéliande, the ground of an old quarry is covered with small cairns. Visitors stack stones to make a wish, sometimes slipping folded notes between them. Some call the place the “sacred esplanade” and walk between th",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
         "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Capital One VentureOne Rewards Credit Card – Miles Boost Review",
+      "link": "https://www.nomadicmatt.com/travel-blogs/capital-one-ventureone-rewards-miles-boost-review/",
+      "date": "Tue, 01 Dec 2026 14:21:35 +0000",
+      "summary": "Earning and using miles is my favorite way to keep my travel costs low. I talk about it a lot on this website, in my email newsletters, and on social media. Naturally, people ask me all the time, “Matt, what’s the best travel credit card out there?” But I don’",
+      "source": "nomadic-matt",
+      "sourceLabel": {
+        "en": "Nomadic Matt",
+        "ko": "노매딕 맷"
       }
     },
     {
@@ -114,17 +125,6 @@
         "en": "Nomadic Matt",
         "ko": "노매딕 맷"
       }
-    },
-    {
-      "title": "Capital One Venture Business Card Review",
-      "link": "https://www.nomadicmatt.com/travel-blogs/capital-one-venture-business-review/",
-      "date": "Fri, 01 May 2026 15:30:42 +0000",
-      "summary": "If you’re a traveler like me, chances are you’re always on the lookout for ways to make your trips more affordable. That’s why I collect points and miles: they help me lower my travel costs so I can spend my money on what’s actually important…which is usually ",
-      "source": "nomadic-matt",
-      "sourceLabel": {
-        "en": "Nomadic Matt",
-        "ko": "노매딕 맷"
-      }
     }
   ],
   "feedIsStale": false,
@@ -153,7 +153,7 @@
     }
   ],
   "enrichment": {
-    "ok": 0,
-    "failed": 6
+    "ok": 6,
+    "failed": 0
   }
 }
