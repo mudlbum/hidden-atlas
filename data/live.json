@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T23:53:03.283Z",
-  "date": "2026-12-01",
+  "generatedAt": "2026-12-03T05:01:43.508Z",
+  "date": "2026-12-03",
   "rotation": {
     "places": [
-      "savaii",
-      "bale",
-      "kotohira"
+      "torotoro",
+      "alentejo",
+      "plovdiv"
     ],
-    "tip": "packcube",
-    "eat": "kaymak"
+    "tip": "seat",
+    "eat": "tarte"
   },
   "counts": {
     "places": 87,
@@ -17,10 +17,10 @@
   },
   "feed": [
     {
-      "title": "The Roxy Theater in Muskogee, Oklahoma",
-      "link": "https://www.atlasobscura.com/places/the-roxy-theater-muskogee",
-      "date": "Tue, 01 Dec 2026 16:00:00 -0500",
-      "summary": "Step back into classic Americana at the Roxy Theater, one of downtown Muskogee, Oklahoma's most beloved landmarks. Originally opening it's doors in 1948 as a movie house, this charming venue has been lovingly restored and reinvented as a vibrant multi-purpose ",
+      "title": "Yates Mill in Raleigh, North Carolina",
+      "link": "https://www.atlasobscura.com/places/yates-mill",
+      "date": "Wed, 02 Dec 2026 16:00:00 -0500",
+      "summary": "Just outside the North Carolina Sate capitol, Raleigh, Yates Mill is a true anachronism as the sole operational example of a working 19th century water-powered grist mill. The original mill was constructed in the 1750s during the colonial period, but the curre",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -28,10 +28,10 @@
       }
     },
     {
-      "title": "Église du Graal (Church of the Grail) in Tréhorenteuc, France",
-      "link": "https://www.atlasobscura.com/places/eglise-du-graal-church-of-the-grail",
-      "date": "Tue, 01 Dec 2026 14:00:00 -0500",
-      "summary": "When Abbé Henri Gillard became rector of Tréhorenteuc in 1942, he set out to revive his parish by turning its small church into a place of art and reflection. Over twenty years, he designed every window, painting and mosaic himself, blending Christian symbolis",
+      "title": "Orrido di Bellano in Bellano, Italy",
+      "link": "https://www.atlasobscura.com/places/orrido-di-bellano",
+      "date": "Wed, 02 Dec 2026 14:00:00 -0500",
+      "summary": "The Orrido is a narrow gorge carved by the River Pioverna as it flows toward Lake Como in the town of Bellano. Visitors walk along a pathway anchored to the side of the gorge as the raging torrent of water rushes below. Winding through the narrow canyon, the p",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -39,10 +39,10 @@
       }
     },
     {
-      "title": "13 Retro Diners Serving Up Classic Americana",
-      "link": "https://www.atlasobscura.com/articles/retro-diners-classic-americana",
-      "date": "Tue, 01 Dec 2026 13:45:00 -0500",
-      "summary": "Few things in life are as reliable as diner food. Whether it’s the crack of dawn halfway through a long road trip or midafternoon the day after a bender, hard-scrambled eggs with greasy hash browns and a big mug of drip coffee will never not hit the spot. And ",
+      "title": "‘Two Cultures in Love’ in Madrid, Spain",
+      "link": "https://www.atlasobscura.com/places/two-cultures-in-love",
+      "date": "Wed, 02 Dec 2026 12:00:00 -0500",
+      "summary": "Although Madrileños had already nicknamed it “The Chinese Arch of Usera” before its inauguration, the structure is officially called 'Two Cultures in Love.' True to its name, it brings together symbols of Madrid and China: a bear representing the city of Madri",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -50,10 +50,10 @@
       }
     },
     {
-      "title": "Fontaine de Barenton in Paimpont, France",
-      "link": "https://www.atlasobscura.com/places/fontaine-de-barenton",
-      "date": "Tue, 01 Dec 2026 12:00:00 -0500",
-      "summary": "Around 1160, the Norman poet Wace described a fountain in the forest of Brocéliande: hunters would scoop up its water and splash it onto a nearby stone slab to make it rain. Wace was curious enough to make the trip himself. He found no marvel, no fairy, no sto",
+      "title": "Discover Prague’s Hidden Secrets",
+      "link": "https://www.atlasobscura.com/articles/discover-prague-hidden-secrets",
+      "date": "Wed, 02 Dec 2026 11:30:00 -0500",
+      "summary": "Since A.D. 870, when Prince Bořivoj I of the Přemyslid dynasty initiated the construction of Prague Castle, Czechia’s largest city has been the subject of innumerable myths, legends, and mysteries. From a hallway full of warped and twisted mirrors to a communi",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -61,10 +61,10 @@
       }
     },
     {
-      "title": "Cairns of the Fontaine de Jouvence in Paimpont, France",
-      "link": "https://www.atlasobscura.com/places/cairns-of-the-fontaine-de-jouvence",
-      "date": "Tue, 01 Dec 2026 10:00:00 -0500",
-      "summary": "In a clearing on the edge of the forest of Brocéliande, the ground of an old quarry is covered with small cairns. Visitors stack stones to make a wish, sometimes slipping folded notes between them. Some call the place the “sacred esplanade” and walk between th",
+      "title": "Flessenscheepjes Museum in Enkhuizen, Netherlands",
+      "link": "https://www.atlasobscura.com/places/flessenscheepjes-museum",
+      "date": "Wed, 02 Dec 2026 10:00:00 -0500",
+      "summary": "Bottled ships are seen by most as a type of decorative item an perhaps a tacky tourist item, but what few people know is that this practice is a centuries old tradition originating from bored sailors. The Flessenscheepjes Museum (ship bottle museum) opened its",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
