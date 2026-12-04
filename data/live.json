@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T05:01:43.508Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-04T05:57:33.551Z",
+  "date": "2026-12-04",
   "rotation": {
     "places": [
-      "torotoro",
-      "alentejo",
-      "plovdiv"
+      "gasadalur",
+      "senja",
+      "curonian"
     ],
-    "tip": "seat",
-    "eat": "tarte"
+    "tip": "photopeople",
+    "eat": "fafa"
   },
   "counts": {
     "places": 87,
@@ -17,54 +17,54 @@
   },
   "feed": [
     {
+      "title": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
+      "link": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
+      "date": "Thu, 03 Dec 2026 16:00:00 -0500",
+      "summary": "Perched on the edge of the Lincolnshire Wolds overlooking the meeting of the River Trent and Humber, Julian’s Bower is a rare surviving medieval turf labyrinth, around 13 metres across with a single winding path passing through 11 concentric rings to the centr",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Dolly’s House in Ketchikan, Alaska",
+      "link": "https://www.atlasobscura.com/places/dollys-house",
+      "date": "Thu, 03 Dec 2026 14:00:00 -0500",
+      "summary": "Dolly’s House Museum is a wild glimpse into the seedy underbelly of Alaska’s Gold Rush era — back when there were no video games, no streaming, and apparently no shortage of ways for a single man to get himself into trouble. After long days working the woods, ",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Hôtel Cornavin’s Giant Pendulum Clock in Geneva, Switzerland",
+      "link": "https://www.atlasobscura.com/places/hotel-cornavins-giant-pendulum-clock",
+      "date": "Thu, 03 Dec 2026 12:00:00 -0500",
+      "summary": "When you land at the Geneva airport you're immediately confronted by two realities: this city has a lot of banks and they love their clocks. Most of the clocks come in wrist watch form, the kind you spend a mortgage payment on (or several mortgage payments). B",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "The Swinery in Bedford, Pennsylvania",
+      "link": "https://www.atlasobscura.com/places/the-swinery",
+      "date": "Thu, 03 Dec 2026 10:00:00 -0500",
+      "summary": "The Swinery stands as a quirky testament to small-town agricultural heritage and, well, pigs. Tucked into an unassuming building behind a winery in downtown Bedford, PA, artist Barry Haver has transformed \"The Swinery Behind the Winery\" into a local curiosity ",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
       "title": "Yates Mill in Raleigh, North Carolina",
       "link": "https://www.atlasobscura.com/places/yates-mill",
       "date": "Wed, 02 Dec 2026 16:00:00 -0500",
       "summary": "Just outside the North Carolina Sate capitol, Raleigh, Yates Mill is a true anachronism as the sole operational example of a working 19th century water-powered grist mill. The original mill was constructed in the 1750s during the colonial period, but the curre",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Orrido di Bellano in Bellano, Italy",
-      "link": "https://www.atlasobscura.com/places/orrido-di-bellano",
-      "date": "Wed, 02 Dec 2026 14:00:00 -0500",
-      "summary": "The Orrido is a narrow gorge carved by the River Pioverna as it flows toward Lake Como in the town of Bellano. Visitors walk along a pathway anchored to the side of the gorge as the raging torrent of water rushes below. Winding through the narrow canyon, the p",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "‘Two Cultures in Love’ in Madrid, Spain",
-      "link": "https://www.atlasobscura.com/places/two-cultures-in-love",
-      "date": "Wed, 02 Dec 2026 12:00:00 -0500",
-      "summary": "Although Madrileños had already nicknamed it “The Chinese Arch of Usera” before its inauguration, the structure is officially called 'Two Cultures in Love.' True to its name, it brings together symbols of Madrid and China: a bear representing the city of Madri",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Discover Prague’s Hidden Secrets",
-      "link": "https://www.atlasobscura.com/articles/discover-prague-hidden-secrets",
-      "date": "Wed, 02 Dec 2026 11:30:00 -0500",
-      "summary": "Since A.D. 870, when Prince Bořivoj I of the Přemyslid dynasty initiated the construction of Prague Castle, Czechia’s largest city has been the subject of innumerable myths, legends, and mysteries. From a hallway full of warped and twisted mirrors to a communi",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Flessenscheepjes Museum in Enkhuizen, Netherlands",
-      "link": "https://www.atlasobscura.com/places/flessenscheepjes-museum",
-      "date": "Wed, 02 Dec 2026 10:00:00 -0500",
-      "summary": "Bottled ships are seen by most as a type of decorative item an perhaps a tacky tourist item, but what few people know is that this practice is a centuries old tradition originating from bored sailors. The Flessenscheepjes Museum (ship bottle museum) opened its",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -153,7 +153,7 @@
     }
   ],
   "enrichment": {
-    "ok": 6,
-    "failed": 0
+    "ok": 2,
+    "failed": 4
   }
 }
