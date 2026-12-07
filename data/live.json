@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T14:25:34.799Z",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-07T17:00:07.834Z",
+  "date": "2026-12-07",
   "rotation": {
     "places": [
-      "orkhon",
-      "jardin",
-      "ometepe"
+      "sado",
+      "tusheti",
+      "jaffna"
     ],
-    "tip": "landborder",
-    "eat": "honghapbap"
+    "tip": "reviews",
+    "eat": "lupulu"
   },
   "counts": {
     "places": 87,
@@ -16,6 +16,17 @@
     "eats": 33
   },
   "feed": [
+    {
+      "title": "Monument to the Capa de Honras in Miranda do Douro, Portugal",
+      "link": "https://www.atlasobscura.com/places/monument-to-the-capa-de-honras",
+      "date": "Mon, 07 Dec 2026 10:00:00 -0500",
+      "summary": "At first glance, the figures in this monument in Miranda do Douro might look as though they are dressed for a medieval royal procession. Their impressive outfits, however, are not theatrical costumes but a tribute to one of the region’s most distinctive tradit",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
     {
       "title": "The Top 10 New Place Pages of 2026",
       "link": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026",
@@ -54,17 +65,6 @@
       "link": "https://www.atlasobscura.com/places/tantiusques",
       "date": "Fri, 04 Dec 2026 12:02:00 -0500",
       "summary": "It’s something almost anyone who’s been in a school or office has probably seen; a yellow pencil with green accents boldly labeled “Dixon Ticonderoga”. The company manufactures around 700 million pencils annually and can be found all over the world. The Dixon ",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
-      "link": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
-      "date": "Thu, 03 Dec 2026 16:00:00 -0500",
-      "summary": "Perched on the edge of the Lincolnshire Wolds overlooking the meeting of the River Trent and Humber, Julian’s Bower is a rare surviving medieval turf labyrinth, around 13 metres across with a single winding path passing through 11 concentric rings to the centr",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
