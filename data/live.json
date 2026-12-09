@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T16:43:20.577Z",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-09T18:58:10.081Z",
+  "date": "2026-12-09",
   "rotation": {
     "places": [
-      "kuching",
-      "likoma",
-      "ibera"
+      "salina",
+      "suncheon",
+      "caobang"
     ],
-    "tip": "etias",
-    "eat": "pampaku"
+    "tip": "markets",
+    "eat": "pastilla"
   },
   "counts": {
     "places": 87,
@@ -17,10 +17,10 @@
   },
   "feed": [
     {
-      "title": "Domus Municipalis in Bragança, Portugal",
-      "link": "https://www.atlasobscura.com/places/domus-municipalis",
-      "date": "Tue, 08 Dec 2026 10:00:00 -0500",
-      "summary": "What looks like a medieval meeting hall hiding behind dozens of tiny windows has a secret beneath its feet. Bragança’s Domus Municipalis is actually two buildings in one: a water cistern below and an enigmatic gathering place above. Considered the only survivi",
+      "title": "Stone Knoll Henge in Chapel Hill, North Carolina",
+      "link": "https://www.atlasobscura.com/places/stone-knoll-henge",
+      "date": "Wed, 09 Dec 2026 12:00:00 -0500",
+      "summary": "Tucked back along Old Hwy 86 lies the Stone Knoll subdivision and the stone henge the architect John Hartley created for the neighborhood. Harley created several subdivisions and independent homes in the Triangle area, and many of them included elements of com",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -28,10 +28,10 @@
       }
     },
     {
-      "title": "7 Real-Life Christmas Movie Locations You Can Visit",
-      "link": "https://www.atlasobscura.com/articles/real-life-chrismas-movie-locations-to-visit",
-      "date": "Tue, 08 Dec 2026 09:40:00 -0500",
-      "summary": "One of the best parts of the holidays is revisiting classic Christmas movies, ideally with a boozy eggnog in hand and a belly full of peppermint bark. At this time of year, when families come together for festive feasts and cutthroat white elephant exchanges, ",
+      "title": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
+      "link": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi",
+      "date": "Wed, 09 Dec 2026 10:00:00 -0500",
+      "summary": "Standing amidst modern city blocks in central Quy Nhon, the Twin Champa Towers (Tháp Đôi) offer a striking temporal rupture where an ancient civilization endures inside a contemporary metropolis. Constructed around the late twelfth to early thirteenth century ",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -39,10 +39,10 @@
       }
     },
     {
-      "title": "Steampunk Lychee Tree in Singapore, Singapore",
-      "link": "https://www.atlasobscura.com/places/steampunk-lychee-tree",
-      "date": "Mon, 07 Dec 2026 16:52:00 -0500",
-      "summary": "The only one of its kind to receive heritage status in Singapore, this lychee tree is a glimpse of steampunk and Mother Nature combined, with its trunk supported by industrial-like metal rings. To continue growing despite environmental damage, this lychee tree",
+      "title": "Chapel of St. Dismas in Zagreb, Croatia",
+      "link": "https://www.atlasobscura.com/places/chapel-of-st-dismas",
+      "date": "Tue, 08 Dec 2026 16:00:00 -0500",
+      "summary": "Just north of Zagreb Cathedral, a small Baroque chapel marks a stop once made by prisoners on their way to execution. In the days when Kaptol had a northern gate, condemned prisoners were taken through it to be put to death outside the walls. At the chapel, th",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -50,10 +50,10 @@
       }
     },
     {
-      "title": "Sri Lankathilake Rajamaha Viharaya in Daulagala, Sri Lanka",
-      "link": "https://www.atlasobscura.com/places/sri-lankathilake-rajamaha-viharaya",
-      "date": "Mon, 07 Dec 2026 16:52:00 -0500",
-      "summary": "Sri Lankathilake Rajamaha Viharaya is a beautiful example of religious syncretism at its best. The temple dates back to the 14 th century CE, when both Hinduism and Buddhism were practiced in the Kingdom of Gampola. During that time, it was not uncommon for te",
+      "title": "Giant Novelty Adirondack Chairs in Bar Harbor, Maine",
+      "link": "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor",
+      "date": "Tue, 08 Dec 2026 14:00:00 -0500",
+      "summary": "Just outside of Acadia National Park, on the grounds of a cute family and pet friendly hotel, sit two giant Adirondack chairs that are perfect for a quick stop and photo op. Located approx 5 minutes from Acadia National Park (park shuttle busses are available ",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -61,10 +61,10 @@
       }
     },
     {
-      "title": "Madaq boat window in Leiden, Netherlands",
-      "link": "https://www.atlasobscura.com/places/madaq-boat-window",
-      "date": "Mon, 07 Dec 2026 16:52:00 -0500",
-      "summary": "People who sell ice cream typically try to maximize their clientele with location and advertising; however, few will go as far as this Dutch chocolatier by catering to people on boats. From the street, Madaq seems like your typical chocolatier, selling the usu",
+      "title": "Sean Connery Bust in Tallinn, Estonia",
+      "link": "https://www.atlasobscura.com/places/sean-connery-bust",
+      "date": "Tue, 08 Dec 2026 12:00:00 -0500",
+      "summary": "From the street in Tallinn, the gate looks like nothing more than the entrance to a restaurant, and the many people strolling past seldom give it a second glance. Inside, a cozy, quiet courtyard lined with trees and shrubs runs back along the foot of the old t",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -153,7 +153,7 @@
     }
   ],
   "enrichment": {
-    "ok": 0,
+    "ok": 6,
     "failed": 0
   }
 }
