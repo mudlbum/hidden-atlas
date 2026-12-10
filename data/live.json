@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T18:58:10.081Z",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-10T20:53:44.784Z",
+  "date": "2026-12-10",
   "rotation": {
     "places": [
-      "salina",
-      "suncheon",
-      "caobang"
+      "lordhowe",
+      "rwenzori",
+      "ohrid"
     ],
-    "tip": "markets",
-    "eat": "pastilla"
+    "tip": "fees2026",
+    "eat": "honghapbap"
   },
   "counts": {
     "places": 87,
@@ -16,6 +16,39 @@
     "eats": 33
   },
   "feed": [
+    {
+      "title": "Light Circus Nevada Neon Museum in Reno, Nevada",
+      "link": "https://www.atlasobscura.com/places/light-circus-nevada-neon-museum",
+      "date": "Thu, 10 Dec 2026 14:00:00 -0500",
+      "summary": "Reno has a wonderful new museum showcasing the neon sign collection of Will Durham. It is located on the bottom floor of the National Bowling Stadium. This collection has so much historical and cultural importance to a changing Nevada. For those who've lived h",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "The Black Madonna of Marija Bistrica in Marija Bistrica, Croatia",
+      "link": "https://www.atlasobscura.com/places/the-black-madonna-of-marija-bistrica",
+      "date": "Thu, 10 Dec 2026 12:00:00 -0500",
+      "summary": "The statue that draws pilgrims to Marija Bistrica was once hidden inside the very church where it is now venerated. Carved from wood in the late 15th century, it depicts the Virgin Mary holding the infant Jesus. It originally stood at a shrine on nearby Vinski",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Tay Son Heaven and Earth Esplanade in Binh Phu, Vietnam",
+      "link": "https://www.atlasobscura.com/places/tay-son-heaven-and-earth-esplanade",
+      "date": "Thu, 10 Dec 2026 10:00:00 -0500",
+      "summary": "Rising atop the sacred summit of An Son Mountain in Tay Son district, the Tay Son Heaven and Earth Esplanade (Đàn Tế Trời Đất) stands as a monumental stone reconstruction of the ancient imperial altar where the Tay Son brothers petitioned the cosmos before lau",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
     {
       "title": "Stone Knoll Henge in Chapel Hill, North Carolina",
       "link": "https://www.atlasobscura.com/places/stone-knoll-henge",
@@ -32,39 +65,6 @@
       "link": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi",
       "date": "Wed, 09 Dec 2026 10:00:00 -0500",
       "summary": "Standing amidst modern city blocks in central Quy Nhon, the Twin Champa Towers (Tháp Đôi) offer a striking temporal rupture where an ancient civilization endures inside a contemporary metropolis. Constructed around the late twelfth to early thirteenth century ",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Chapel of St. Dismas in Zagreb, Croatia",
-      "link": "https://www.atlasobscura.com/places/chapel-of-st-dismas",
-      "date": "Tue, 08 Dec 2026 16:00:00 -0500",
-      "summary": "Just north of Zagreb Cathedral, a small Baroque chapel marks a stop once made by prisoners on their way to execution. In the days when Kaptol had a northern gate, condemned prisoners were taken through it to be put to death outside the walls. At the chapel, th",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Giant Novelty Adirondack Chairs in Bar Harbor, Maine",
-      "link": "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor",
-      "date": "Tue, 08 Dec 2026 14:00:00 -0500",
-      "summary": "Just outside of Acadia National Park, on the grounds of a cute family and pet friendly hotel, sit two giant Adirondack chairs that are perfect for a quick stop and photo op. Located approx 5 minutes from Acadia National Park (park shuttle busses are available ",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Sean Connery Bust in Tallinn, Estonia",
-      "link": "https://www.atlasobscura.com/places/sean-connery-bust",
-      "date": "Tue, 08 Dec 2026 12:00:00 -0500",
-      "summary": "From the street in Tallinn, the gate looks like nothing more than the entrance to a restaurant, and the many people strolling past seldom give it a second glance. Inside, a cozy, quiet courtyard lined with trees and shrubs runs back along the foot of the old t",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
