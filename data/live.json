@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T20:44:17.993Z",
-  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T19:56:24.134Z",
+  "date": "2026-12-13",
   "rotation": {
     "places": [
-      "jardin",
-      "ometepe",
-      "quilotoa"
+      "bale",
+      "kotohira",
+      "santoantao"
     ],
-    "tip": "festivals",
-    "eat": "fafa"
+    "tip": "visaonarrival",
+    "eat": "khinkali"
   },
   "counts": {
     "places": 87,
@@ -17,10 +17,10 @@
   },
   "feed": [
     {
-      "title": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
-      "link": "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
-      "date": "Fri, 11 Dec 2026 16:00:00 -0500",
-      "summary": "Da Lat sits 1,500 meters up in Vietnam's Central Highlands, cool enough to be called the city of eternal spring, but it never snows here. That hasn't stopped one hillside farm in the Mang Lin pine forest from building its own winter. Puppy Farm started as a pl",
+      "title": "AO’s Most Viral Reddit Moments of 2026",
+      "link": "https://www.atlasobscura.com/articles/viral-reddit-moments-2026",
+      "date": "Sat, 12 Dec 2026 12:02:00 -0500",
+      "summary": "We’re big Reddit fans here at Atlas Obscura. There’s no better place for discussing the world’s weirdest and most wonderful places, and we’re lucky enough that, from time to time, our stories make waves across the platform. In 2026, AO readers flocked to Reddi",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -39,10 +39,10 @@
       }
     },
     {
-      "title": "Tikaboo Valley in Nevada",
-      "link": "https://www.atlasobscura.com/places/tikaboo-valley",
-      "date": "Fri, 11 Dec 2026 14:00:00 -0500",
-      "summary": "Along a dusty desert backroad in southern Nevada lies the convergence zone of two diverging species of yuccas. Tikaboo Valley is the sole meeting point of eastern and western Joshua trees. Western Joshua trees ( yucca brevifolia ), like those in Joshua Tree Na",
+      "title": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
+      "link": "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
+      "date": "Fri, 11 Dec 2026 16:00:00 -0500",
+      "summary": "Da Lat sits 1,500 meters up in Vietnam's Central Highlands, cool enough to be called the city of eternal spring, but it never snows here. That hasn't stopped one hillside farm in the Mang Lin pine forest from building its own winter. Puppy Farm started as a pl",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -61,10 +61,10 @@
       }
     },
     {
-      "title": "Kurukuru Wanko in Tokyo, Japan",
-      "link": "https://www.atlasobscura.com/places/kurukuru-wanko",
-      "date": "Fri, 11 Dec 2026 12:00:00 -0500",
-      "summary": "Wanko soba is an eating custom from Iwate Prefecture in northern Japan, said to have been passed down for around 400 years in the Hanamaki area. Traditionally, a server stands beside each diner and flips a single mouthful of soba into their bowl the moment it'",
+      "title": "Tikaboo Valley in Nevada",
+      "link": "https://www.atlasobscura.com/places/tikaboo-valley",
+      "date": "Fri, 11 Dec 2026 14:00:00 -0500",
+      "summary": "Along a dusty desert backroad in southern Nevada lies the convergence zone of two diverging species of yuccas. Tikaboo Valley is the sole meeting point of eastern and western Joshua trees. Western Joshua trees ( yucca brevifolia ), like those in Joshua Tree Na",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -153,7 +153,7 @@
     }
   ],
   "enrichment": {
-    "ok": 0,
+    "ok": 6,
     "failed": 0
   }
 }
