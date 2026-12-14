@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T19:56:24.134Z",
-  "date": "2026-12-13",
+  "generatedAt": "2026-12-14T22:40:19.183Z",
+  "date": "2026-12-14",
   "rotation": {
     "places": [
-      "bale",
-      "kotohira",
-      "santoantao"
+      "charyn",
+      "driftless",
+      "raivavae"
     ],
-    "tip": "visaonarrival",
-    "eat": "khinkali"
+    "tip": "protectedbooking",
+    "eat": "pastelnata"
   },
   "counts": {
     "places": 87,
@@ -17,54 +17,54 @@
   },
   "feed": [
     {
+      "title": "A Séance With Victor in Saint Peter Port, Guernsey",
+      "link": "https://www.atlasobscura.com/places/a-seance-with-victor",
+      "date": "Mon, 14 Dec 2026 16:00:00 -0500",
+      "summary": "When the States of Guernsey resurfaced Market Street up to the bottom of Mill Street in 2019, they inlaid a Victor Hugo quotation directly into the granite paving celebrating the island where the French author spent fifteen years in political exile (1855–1870)",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Fjellet P-Hus (Fjellet Parking House or Fjellet Parking Tunnel) in Tromsø, Norway",
+      "link": "https://www.atlasobscura.com/places/fjellet-p-hus-fjellet-parking-house-or-fjellet-parking-tunnel",
+      "date": "Mon, 14 Dec 2026 14:00:00 -0500",
+      "summary": "Fjellet P-Hus is a massive underground tunnel system which spans most of Tromsø, Norway's city center. It is currently used as a parking facility with car and pedestrian access throughout the city. The complex was originally constructed during the 1980s as a d",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Physicians’ Gallery in Edinburgh, Scotland",
+      "link": "https://www.atlasobscura.com/places/physicians-gallery",
+      "date": "Mon, 14 Dec 2026 12:00:00 -0500",
+      "summary": "This free museum is small but it's packed with interesting stories about the weird and wonderful history of medicine, as well as modern medicine, health and the human body. The Physicians' Gallery has two rooms. In the first you'll find the temporary exhibitio",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Historic Taftsville Covered Bridge in Woodstock, Vermont",
+      "link": "https://www.atlasobscura.com/places/historic-taftsville-covered-bridge",
+      "date": "Mon, 14 Dec 2026 10:00:00 -0500",
+      "summary": "Just east of picturesque Woodstock, Vermont, sits the Historic Taftsville Covered Bridge. Truly one of the most beautiful and widely photographed covered bridges in the U.S. Built in 1836 by local resident Solomon Emmons III, it took the place of three previou",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
       "title": "AO’s Most Viral Reddit Moments of 2026",
       "link": "https://www.atlasobscura.com/articles/viral-reddit-moments-2026",
       "date": "Sat, 12 Dec 2026 12:02:00 -0500",
       "summary": "We’re big Reddit fans here at Atlas Obscura. There’s no better place for discussing the world’s weirdest and most wonderful places, and we’re lucky enough that, from time to time, our stories make waves across the platform. In 2026, AO readers flocked to Reddi",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Chu Dang Ya Volcano in Bien Ho, Vietnam",
-      "link": "https://www.atlasobscura.com/places/chu-dang-ya-volcano",
-      "date": "Fri, 11 Dec 2026 16:00:00 -0500",
-      "summary": "Rising silently above the basalt plains of Gia Lai, Chu Dang Ya presents a mesmerizing geological juxtaposition of violent ancient origins and serene highland life. Millions of years ago, this land was a raging inferno of molten magma, leaving behind an extrao",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
-      "link": "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
-      "date": "Fri, 11 Dec 2026 16:00:00 -0500",
-      "summary": "Da Lat sits 1,500 meters up in Vietnam's Central Highlands, cool enough to be called the city of eternal spring, but it never snows here. That hasn't stopped one hillside farm in the Mang Lin pine forest from building its own winter. Puppy Farm started as a pl",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Museu da Fábrica da Baleia do Boqueirão in Santa Cruz das Flores, Portugal",
-      "link": "https://www.atlasobscura.com/places/museu-da-fabrica-da-baleia-do-boqueirao",
-      "date": "Fri, 11 Dec 2026 14:00:00 -0500",
-      "summary": "This museum gives you the history of the industry as well as the stories of the people involved in both Portuguese and English. There is a lifesize sperm whale mid-process in front of the building to give you a perspective of the giants these hunters were afte",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Tikaboo Valley in Nevada",
-      "link": "https://www.atlasobscura.com/places/tikaboo-valley",
-      "date": "Fri, 11 Dec 2026 14:00:00 -0500",
-      "summary": "Along a dusty desert backroad in southern Nevada lies the convergence zone of two diverging species of yuccas. Tikaboo Valley is the sole meeting point of eastern and western Joshua trees. Western Joshua trees ( yucca brevifolia ), like those in Joshua Tree Na",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
