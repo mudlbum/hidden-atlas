@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T10:46:41.455Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-20T10:50:36.248Z",
+  "date": "2026-12-20",
   "rotation": {
     "places": [
-      "lencois",
-      "koreanpark",
-      "chapada"
+      "kumano",
+      "songkul",
+      "kuching"
     ],
-    "tip": "overtourism",
-    "eat": "ourite"
+    "tip": "shoulder",
+    "eat": "pastilla"
   },
   "counts": {
     "places": 87,
@@ -70,61 +70,6 @@
         "en": "Atlas Obscura",
         "ko": "아틀라스 옵스큐라"
       }
-    },
-    {
-      "title": "SafetyWing Essential Annual Plan Review",
-      "link": "https://www.nomadicmatt.com/travel-blogs/safetywing-essential-annual/",
-      "date": "Fri, 18 Dec 2026 20:10:55 +0000",
-      "summary": "After nearly two decades of traveling the world, I still never leave home without travel insurance. Why? Because I’ve seen firsthand how useful it can be. It’s been there for me when I’ve lost baggage, had my camera broken, popped an eardrum, been stabbed, and",
-      "source": "nomadic-matt",
-      "sourceLabel": {
-        "en": "Nomadic Matt",
-        "ko": "노매딕 맷"
-      }
-    },
-    {
-      "title": "SafetyWing Nomad Insurance Complete vs. AXA Global Healthcare: Which is Better?",
-      "link": "https://www.nomadicmatt.com/travel-blogs/safetywing-nomad-insurance-comparison/",
-      "date": "Thu, 17 Dec 2026 13:08:55 +0000",
-      "summary": "Disclaimer: This article is not insurance advice. This comparison was put together for research purposes only, based on each provider’s published policy documents at the time of writing. Coverage and prices can change. I’m a SafetyWing ambassador. This post co",
-      "source": "nomadic-matt",
-      "sourceLabel": {
-        "en": "Nomadic Matt",
-        "ko": "노매딕 맷"
-      }
-    },
-    {
-      "title": "Capital One VentureOne Rewards Credit Card – Miles Boost Review",
-      "link": "https://www.nomadicmatt.com/travel-blogs/capital-one-ventureone-rewards-miles-boost-review/",
-      "date": "Tue, 01 Dec 2026 14:21:35 +0000",
-      "summary": "Earning and using miles is my favorite way to keep my travel costs low. I talk about it a lot on this website, in my email newsletters, and on social media. Naturally, people ask me all the time, “Matt, what’s the best travel credit card out there?” But I don’",
-      "source": "nomadic-matt",
-      "sourceLabel": {
-        "en": "Nomadic Matt",
-        "ko": "노매딕 맷"
-      }
-    },
-    {
-      "title": "Holafly Plans: The Best eSIM Plan for Long Term Travelers",
-      "link": "https://www.nomadicmatt.com/travel-blogs/holafly-plans/",
-      "date": "Tue, 28 Jul 2026 16:40:13 +0000",
-      "summary": "There are a lot of eSIM companies in the world. They all work a similar way: you download their app, pick your package, install the eSIM into your smartphone, and off you go. There’s many I like. But one I like more than the rest is Holafly and I’ve been using",
-      "source": "nomadic-matt",
-      "sourceLabel": {
-        "en": "Nomadic Matt",
-        "ko": "노매딕 맷"
-      }
-    },
-    {
-      "title": "Nomad Citizen: A New Social Safety Net for Entrepreneurs",
-      "link": "https://www.nomadicmatt.com/travel-blogs/nomad-citizen-review/",
-      "date": "Thu, 18 Jun 2026 12:07:22 +0000",
-      "summary": "If you’re a digital nomad or a location-independent business owner, you’re either overpaying for fragmented insurance coverage (travel, medical, etc.) or just badly underinsured. You have a health plan, travel insurance, and maybe some medical evacuation cover",
-      "source": "nomadic-matt",
-      "sourceLabel": {
-        "en": "Nomadic Matt",
-        "ko": "노매딕 맷"
-      }
     }
   ],
   "feedIsStale": false,
@@ -136,8 +81,9 @@
     },
     {
       "id": "nomadic-matt",
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "error": "reachable but produced 0 items — feed may have moved or been retired",
+      "optional": false
     },
     {
       "id": "reddit-travel",
@@ -153,7 +99,7 @@
     }
   ],
   "enrichment": {
-    "ok": 7,
-    "failed": 0
+    "ok": 0,
+    "failed": 6
   }
 }
