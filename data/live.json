@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T12:42:08.479Z",
-  "date": "2026-12-22",
+  "generatedAt": "2026-12-23T12:19:08.793Z",
+  "date": "2026-12-23",
   "rotation": {
     "places": [
-      "atiu",
-      "rakiura",
-      "norfolk"
+      "tanna",
+      "tsingy",
+      "pemba"
     ],
-    "tip": "overtourism",
-    "eat": "capers"
+    "tip": "altitude",
+    "eat": "pampaku"
   },
   "counts": {
     "places": 87,
@@ -17,54 +17,54 @@
   },
   "feed": [
     {
+      "title": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
+      "link": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
+      "date": "Tue, 22 Dec 2026 16:00:00 -0500",
+      "summary": "According to legend, this rock is where the Korean courtesan Nongae threw herself off, along with the Japanese general Keyamura Rokusuke in a revenge- and patriotism-laden drowning. Japan invaded Korea in 1592-3. Some Japanese generals were celebrating a battl",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Enoura Observatory in Odawara, Japan",
+      "link": "https://www.atlasobscura.com/places/enoura-observatory",
+      "date": "Tue, 22 Dec 2026 14:00:00 -0500",
+      "summary": "While the Enoura Observatory isn't what one thinks of as an observatory with a telescope on a mountaintop, it is an amazing feat of modern architecture and terraced landscaping — not to mention a relaxing way to spend an afternoon being inspired by the sprawli",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Maquette for the Leeds Brick Man in Leeds, England",
+      "link": "https://www.atlasobscura.com/places/maquette-for-the-leeds-brick-man",
+      "date": "Tue, 22 Dec 2026 12:00:00 -0500",
+      "summary": "Standing almost two meters tall, this curious clay-and-cement figure in Leeds Art Gallery was supposed to be just a miniature of something considerably more ambitious. Created in 1986 by British sculptor Sir Antony Gormley, the Maquette for the Leeds 'Brick Ma",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Lang Song Seminary in Tuy Phuoc, Vietnam",
+      "link": "https://www.atlasobscura.com/places/lang-song-seminary",
+      "date": "Tue, 22 Dec 2026 10:00:00 -0500",
+      "summary": "Hidden away behind a sea of quiet green rice fields, Lang Song Seminary appears like a vanished fragment of nineteenth-century Europe materialized deep within the Vietnamese countryside. Complete with striking Gothic arches, symmetrical colonnades, and intrica",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
       "title": "On the Road With a Relic of St. Francis of Assisi",
       "link": "https://www.atlasobscura.com/articles/st-francis-relic-tour-across-america",
       "date": "Mon, 21 Dec 2026 17:06:00 -0500",
       "summary": "In late November, a cloth soaked in the blood of St. Francis of Assisi arrived in America for a cross-country road trip. To honor the 800th anniversary of the saint’s death, Franciscan Friars Charities is exhibiting the artifact at churches and missions in 11 ",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Ky Co Beach in Quy Nhon Dong, Vietnam",
-      "link": "https://www.atlasobscura.com/places/ky-co-beach",
-      "date": "Mon, 21 Dec 2026 16:00:00 -0500",
-      "summary": "Wedged at the foot of towering granite mountains on the southeastern edge of the Phuong Mai peninsula, Ky Co Beach forms a secluded crescent cove where three sides of rugged stone wall off the shore from the surrounding terrain. This natural geological pocket ",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Vértice in Madrid, Spain",
-      "link": "https://www.atlasobscura.com/places/vertice",
-      "date": "Mon, 21 Dec 2026 14:00:00 -0500",
-      "summary": "Not every monument needs bronze muscles or a stone pedestal to make a statement. In Madrid's Salamanca district, a slender, six-meter-tall prism of light does the talking instead. Named Vértice , this striking luminous monument was inaugurated on March 18, 202",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Corning Whistle in Corning, New York",
-      "link": "https://www.atlasobscura.com/places/corning-whistle",
-      "date": "Mon, 21 Dec 2026 12:00:00 -0500",
-      "summary": "Visitors to Corning, New York may know of the region's history in glassmaking and glass research. However, those same visitors may be surprised to hear a loud steam whistle at 6:45 AM, when the first shift for the glass factory workers would soon be ready. Whi",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Little Sally in High Point, North Carolina",
-      "link": "https://www.atlasobscura.com/places/little-sally",
-      "date": "Mon, 21 Dec 2026 10:00:00 -0500",
-      "summary": "One of seven trolls hidden through North Carolina, Sally is over 10 ft tall. She is clutching a vine-covered tree, which she wields as a scepter. Note the 'hair' is made of old furniture legs, as is fitting for the furniture capital of North America. Sally is ",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -153,7 +153,7 @@
     }
   ],
   "enrichment": {
-    "ok": 0,
+    "ok": 6,
     "failed": 0
   }
 }
