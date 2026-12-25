@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T12:28:17.669Z",
-  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T12:13:45.297Z",
+  "date": "2026-12-25",
   "rotation": {
     "places": [
-      "tafraout",
-      "huayhuash",
-      "catlins"
+      "tottori",
+      "nuratau",
+      "spiti"
     ],
-    "tip": "visaonarrival",
-    "eat": "potatonaxos"
+    "tip": "festivals",
+    "eat": "honghapbap"
   },
   "counts": {
     "places": 87,
@@ -17,54 +17,54 @@
   },
   "feed": [
     {
+      "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
+      "link": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
+      "date": "Thu, 24 Dec 2026 16:00:00 -0500",
+      "summary": "While there are thousands of minor basilicas spread around the world, there are only 94 minor basilicas in the United States. The University of Notre Dame campus is blessed to have the Basilica of the Sacred Heart, which was consecrated in 1888 and designated ",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "The Cordero Coat of Arms in Madrid, Spain",
+      "link": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
+      "date": "Thu, 24 Dec 2026 14:00:00 -0500",
+      "summary": "Look up above the fast-food signs at the corner of Calle Mayor and Calle de Esparteros, and you might spot a curious stone coat of arms. Some visitors mistake it for Madrid’s official emblem, perhaps encouraged by the bears among its heraldic decorations. In f",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Revolution in Tbilisi, Georgia",
+      "link": "https://www.atlasobscura.com/places/revolution-tbilisi",
+      "date": "Thu, 24 Dec 2026 12:00:00 -0500",
+      "summary": "Inside Tbilisi’s Nikoloz Baratashvili Bridge, Revolution is a spacious music and art venue with a psychedelic, almost boudoir-like intimacy. Coloured light and soft seating bring listeners close to performers, while the city crosses the river overhead. A night",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Monument to Human Rights in Paris, France",
+      "link": "https://www.atlasobscura.com/places/monument-to-human-rights",
+      "date": "Thu, 24 Dec 2026 10:00:00 -0500",
+      "summary": "Across the Champ de Mars from the Eiffel Tower stands a tall, mysterious structure. Bronze panels and stone reliefs overflow with figures, symbols, diagrams, and texts in various languages. An acrobat does a backflip. A snake eats its tail. The All-Seeing Eye ",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
       "title": "Balboa Island Ferry in Newport Beach, California",
       "link": "https://www.atlasobscura.com/places/balboa-island-ferry",
       "date": "Wed, 23 Dec 2026 16:00:00 -0500",
       "summary": "The Balboa Island Ferry has been providing passage between Balboa Peninsula and Balboa Island since 1919. The crossing is about 800 feet across the Newport Harbor. It is Newport Beach's oldest continuously running business, and has been owned by the Beek famil",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Salzburg Witch Tower Memorial in Salzburg, Austria",
-      "link": "https://www.atlasobscura.com/places/salzburg-witch-tower-memorial",
-      "date": "Wed, 23 Dec 2026 14:00:00 -0500",
-      "summary": "On the corner of Paris-Lodron-Straße and Wolf-Dietrich-Straße, a plain postwar building carries a dark memory: a burning pyre in mosaic, signed \"KW 1964.\" The Hexenturm, or Witch Tower, once stood here. Built in the 15th century as a corner tower of the city f",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Heaven Skate Park in Hartford, Connecticut",
-      "link": "https://www.atlasobscura.com/places/heaven-skate-park",
-      "date": "Wed, 23 Dec 2026 12:00:00 -0500",
-      "summary": "At least as early as the 1860s it has been said, to paraphrase slightly, one person’s trash is another person’s treasure. This proved true for New Ross, County Wexford Park, built on a platform over Interstate-84/U.S. 6 and dedicated on February 27, 1995 to Ha",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Stone Bridge (Камен Мост) in Shkupi, North Macedonia",
-      "link": "https://www.atlasobscura.com/places/stone-bridge",
-      "date": "Wed, 23 Dec 2026 10:00:00 -0500",
-      "summary": "Crossing the Vardar River in the heart of Skopje, the Stone Bridge has connected the two sides of the city for centuries. Its massive stone piers and semicircular arches form one of the defining sights of the Macedonian capital, linking Macedonia Square on one",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
-      "link": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
-      "date": "Tue, 22 Dec 2026 16:00:00 -0500",
-      "summary": "According to legend, this rock is where the Korean courtesan Nongae threw herself off, along with the Japanese general Keyamura Rokusuke in a revenge- and patriotism-laden drowning. Japan invaded Korea in 1592-3. Some Japanese generals were celebrating a battl",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -153,7 +153,7 @@
     }
   ],
   "enrichment": {
-    "ok": 6,
+    "ok": 5,
     "failed": 0
   }
 }
