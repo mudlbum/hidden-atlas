@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T14:17:48.915Z",
-  "date": "2026-12-28",
+  "generatedAt": "2026-12-29T13:32:05.661Z",
+  "date": "2026-12-29",
   "rotation": {
     "places": [
-      "lencois",
-      "koreanpark",
-      "chapada"
+      "likoma",
+      "ibera",
+      "savaii"
     ],
-    "tip": "allergy",
-    "eat": "kaymak"
+    "tip": "shoes",
+    "eat": "irenteplate"
   },
   "counts": {
     "places": 87,
@@ -16,6 +16,28 @@
     "eats": 33
   },
   "feed": [
+    {
+      "title": "Silurian Mineral Springhouse in Waukesha, Wisconsin",
+      "link": "https://www.atlasobscura.com/places/silurian-mineral-springhouse",
+      "date": "Mon, 28 Dec 2026 12:00:00 -0500",
+      "summary": "Silurian Mineral Springhouse is a one-story concrete octagonal building that sits in Waukesha Springs Park on the east side of Waukesha. It is all that remains of a beautifully landscaped spa catering to tourists who travelled to Waukesha to consume the health",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Four Tree Island in Portsmouth, New Hampshire",
+      "link": "https://www.atlasobscura.com/places/four-tree-island",
+      "date": "Mon, 28 Dec 2026 10:00:00 -0500",
+      "summary": "While not the smallest island in New Hampshire (that title goes to Becky's Garden on Lake Winnipesaukee), it is nevertheless a very small spit of land that has a very interesting history. Four Tree Island is roughly 3 acres in size (approx 1/10 the size of its",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
     {
       "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
       "link": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
@@ -50,25 +72,14 @@
       }
     },
     {
-      "title": "Monument to Human Rights in Paris, France",
-      "link": "https://www.atlasobscura.com/places/monument-to-human-rights",
-      "date": "Thu, 24 Dec 2026 10:00:00 -0500",
-      "summary": "Across the Champ de Mars from the Eiffel Tower stands a tall, mysterious structure. Bronze panels and stone reliefs overflow with figures, symbols, diagrams, and texts in various languages. An acrobat does a backflip. A snake eats its tail. The All-Seeing Eye ",
-      "source": "atlas-obscura",
+      "title": "How to Spend 5 Days Exploring Tokyo and Tohoku",
+      "link": "https://www.nomadicmatt.com/travel-blogs/exploring-tokyo-and-tohoku/",
+      "date": "Tue, 29 Dec 2026 12:50:47 +0000",
+      "summary": "I’ve been to Japan more times than I can count (ok, actually, I counted: 11). I’ve explored a lot of the country and, since I’ve been so often, I try to get a little more off the beaten track on each subsequent visit. Japan has so much to offer beyond the famo",
+      "source": "nomadic-matt",
       "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Balboa Island Ferry in Newport Beach, California",
-      "link": "https://www.atlasobscura.com/places/balboa-island-ferry",
-      "date": "Wed, 23 Dec 2026 16:00:00 -0500",
-      "summary": "The Balboa Island Ferry has been providing passage between Balboa Peninsula and Balboa Island since 1919. The crossing is about 800 feet across the Newport Harbor. It is Newport Beach's oldest continuously running business, and has been owned by the Beek famil",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
+        "en": "Nomadic Matt",
+        "ko": "노매딕 맷"
       }
     },
     {
@@ -114,17 +125,6 @@
         "en": "Nomadic Matt",
         "ko": "노매딕 맷"
       }
-    },
-    {
-      "title": "Nomad Citizen: A New Social Safety Net for Entrepreneurs",
-      "link": "https://www.nomadicmatt.com/travel-blogs/nomad-citizen-review/",
-      "date": "Thu, 18 Jun 2026 12:07:22 +0000",
-      "summary": "If you’re a digital nomad or a location-independent business owner, you’re either overpaying for fragmented insurance coverage (travel, medical, etc.) or just badly underinsured. You have a health plan, travel insurance, and maybe some medical evacuation cover",
-      "source": "nomadic-matt",
-      "sourceLabel": {
-        "en": "Nomadic Matt",
-        "ko": "노매딕 맷"
-      }
     }
   ],
   "feedIsStale": false,
@@ -153,7 +153,7 @@
     }
   ],
   "enrichment": {
-    "ok": 6,
+    "ok": 0,
     "failed": 0
   }
 }
