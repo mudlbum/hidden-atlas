@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30T12:51:00.577Z",
-  "date": "2026-12-30",
+  "generatedAt": "2026-12-31T13:07:02.033Z",
+  "date": "2026-12-31",
   "rotation": {
     "places": [
-      "songkul",
-      "kuching",
-      "likoma"
+      "wildcoast",
+      "greatbasin",
+      "lencois"
     ],
-    "tip": "altitude",
-    "eat": "capers"
+    "tip": "overtourism",
+    "eat": "nasisumba"
   },
   "counts": {
     "places": 87,
@@ -17,10 +17,10 @@
   },
   "feed": [
     {
-      "title": "Topiary Man of Pearl Alley in Columbus, Ohio",
-      "link": "https://www.atlasobscura.com/places/topiary-man-of-pearl-alley",
-      "date": "Tue, 29 Dec 2026 12:00:00 -0500",
-      "summary": "About 50 feet above the junction of Pearl and Lynn alleys in downtown Columbus, a green figure with a briefcase strides along the edge of a rooftop, as if he's late for a meeting and about to step off. Most people walking below never look up and never see him.",
+      "title": "Comfort Station One in St. Petersburg, Florida",
+      "link": "https://www.atlasobscura.com/places/comfort-station-one",
+      "date": "Wed, 30 Dec 2026 16:46:00 -0500",
+      "summary": "When it comes to public amenities in support of boosting tourism, St. Petersburg doesn't always get it right (cough, green bench controversy, cough), but when it does, the results can be spectacular. Such is the case with Comfort Station One—the city's first p",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -28,10 +28,10 @@
       }
     },
     {
-      "title": "Romney Manor in Old Road Town, Saint Kitts and Nevis",
-      "link": "https://www.atlasobscura.com/places/romney-manor",
-      "date": "Tue, 29 Dec 2026 10:00:00 -0500",
-      "summary": "This 400-year-old plantation once owned by Thomas Jefferson's great, great grandfather Samuel Jefferson is home to an artisanal batik factory. Prior to European conquest of what is now St. Kitts in 1623, the area that is now known as the Romney Estate was the ",
+      "title": "Celestial Ceiling Mural in Glasgow, Scotland",
+      "link": "https://www.atlasobscura.com/places/celestial-ceiling-mural",
+      "date": "Wed, 30 Dec 2026 16:46:00 -0500",
+      "summary": "At the intersection of Byres Road and Great Western Road, one will find a 19th-century church that has been reconfigured into a drinking and entertainment complex. This Glaswegian institution is known as Oran Mor, which is a Scotch-Gaelic term meaning \"big son",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -39,10 +39,10 @@
       }
     },
     {
-      "title": "Silurian Mineral Springhouse in Waukesha, Wisconsin",
-      "link": "https://www.atlasobscura.com/places/silurian-mineral-springhouse",
-      "date": "Mon, 28 Dec 2026 12:00:00 -0500",
-      "summary": "Silurian Mineral Springhouse is a one-story concrete octagonal building that sits in Waukesha Springs Park on the east side of Waukesha. It is all that remains of a beautifully landscaped spa catering to tourists who travelled to Waukesha to consume the health",
+      "title": "Mornington Crescent Tube Station in London, England",
+      "link": "https://www.atlasobscura.com/places/mornington-crescent-tube-station-2",
+      "date": "Wed, 30 Dec 2026 16:46:00 -0500",
+      "summary": "The name of Mornington Crescent underground station is probably known by every person aged over 40 in the UK. It is the name of, and the subject of, a nonsensical game played on the popular BBC radio comedy panel game, I'm Sorry I Haven't a Clue. It has been a",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -50,10 +50,10 @@
       }
     },
     {
-      "title": "Four Tree Island in Portsmouth, New Hampshire",
-      "link": "https://www.atlasobscura.com/places/four-tree-island",
-      "date": "Mon, 28 Dec 2026 10:00:00 -0500",
-      "summary": "While not the smallest island in New Hampshire (that title goes to Becky's Garden on Lake Winnipesaukee), it is nevertheless a very small spit of land that has a very interesting history. Four Tree Island is roughly 3 acres in size (approx 1/10 the size of its",
+      "title": "Kinder Downfall in High Peak, England",
+      "link": "https://www.atlasobscura.com/places/kinder-downfall",
+      "date": "Wed, 30 Dec 2026 16:46:00 -0500",
+      "summary": "The Kinder Downfall path, which leads to the highest point in Derbyshire, England, passes by (in dry weather sometimes directly up) a 30 m rock step which is, in terms of water volume, usually a tiny waterfall. In wet weather it not only becomes an impressive ",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -61,10 +61,10 @@
       }
     },
     {
-      "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
-      "link": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
-      "date": "Thu, 24 Dec 2026 16:00:00 -0500",
-      "summary": "While there are thousands of minor basilicas spread around the world, there are only 94 minor basilicas in the United States. The University of Notre Dame campus is blessed to have the Basilica of the Sacred Heart, which was consecrated in 1888 and designated ",
+      "title": "Robert Rowley's Art Deco Tram Stop Shelters in Leicester, England",
+      "link": "https://www.atlasobscura.com/places/robert-rowleys-art-deco-tram-stops",
+      "date": "Wed, 30 Dec 2026 16:46:00 -0500",
+      "summary": "Robert Rowley was a hosiery magnate from the city of Leicester, one of the UK's major knitting towns. He had several factories and shops (forming the third largest knitting company in Leicester, a city built on mechanised knitting). He donated these five attra",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -153,7 +153,7 @@
     }
   ],
   "enrichment": {
-    "ok": 12,
+    "ok": 6,
     "failed": 0
   }
 }
