@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T13:07:02.033Z",
-  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T13:40:09.026Z",
+  "date": "2027-01-01",
   "rotation": {
     "places": [
-      "wildcoast",
-      "greatbasin",
-      "lencois"
+      "suncheon",
+      "caobang",
+      "orkhon"
     ],
     "tip": "overtourism",
-    "eat": "nasisumba"
+    "eat": "cocoa"
   },
   "counts": {
     "places": 87,
@@ -17,10 +17,21 @@
   },
   "feed": [
     {
-      "title": "Comfort Station One in St. Petersburg, Florida",
-      "link": "https://www.atlasobscura.com/places/comfort-station-one",
-      "date": "Wed, 30 Dec 2026 16:46:00 -0500",
-      "summary": "When it comes to public amenities in support of boosting tourism, St. Petersburg doesn't always get it right (cough, green bench controversy, cough), but when it does, the results can be spectacular. Such is the case with Comfort Station One—the city's first p",
+      "title": "The Silo House in Berlin, Germany",
+      "link": "https://www.atlasobscura.com/places/the-silo-house",
+      "date": "Thu, 31 Dec 2026 12:00:00 -0500",
+      "summary": "The Moabiter Stadtgarten opened in 2012. Built on parts of the decommissioned Moabit freight yard, the former industrial site was transformed into an urban gem. In this place, the boundaries between public park, contemporary art, community garden—as a reinvent",
+      "source": "atlas-obscura",
+      "sourceLabel": {
+        "en": "Atlas Obscura",
+        "ko": "아틀라스 옵스큐라"
+      }
+    },
+    {
+      "title": "Chigusa Records Listening Room in Yokohama, Japan",
+      "link": "https://www.atlasobscura.com/places/chigusa-records-listening-room-music-chronicle-yokohama",
+      "date": "Thu, 31 Dec 2026 10:00:00 -0500",
+      "summary": "In 1933, jazz fan Mamoru Yoshida opened Chigusa, a tiny cafe in Yokohama's Noge district, with about a hundred 78s and an old gramophone. It went on to become Japan's oldest surviving jazz kissa, a place where people came not to chat, but to listen. Future sta",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -39,10 +50,10 @@
       }
     },
     {
-      "title": "Mornington Crescent Tube Station in London, England",
-      "link": "https://www.atlasobscura.com/places/mornington-crescent-tube-station-2",
+      "title": "North Clear Creek Falls in Creede, Colorado",
+      "link": "https://www.atlasobscura.com/places/north-clear-creek-falls",
       "date": "Wed, 30 Dec 2026 16:46:00 -0500",
-      "summary": "The name of Mornington Crescent underground station is probably known by every person aged over 40 in the UK. It is the name of, and the subject of, a nonsensical game played on the popular BBC radio comedy panel game, I'm Sorry I Haven't a Clue. It has been a",
+      "summary": "Along Colorado 149 sits a stunning waterfall on North Clear Creek. The water falls over erosion-resistant Nelson Mountain Tuff, which is 27-million-year-old solidified ash from the San Juan volcanic complex. The falls are about 100 feet tall, plunging into a b",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
@@ -50,21 +61,10 @@
       }
     },
     {
-      "title": "Kinder Downfall in High Peak, England",
-      "link": "https://www.atlasobscura.com/places/kinder-downfall",
+      "title": "Comfort Station One in St. Petersburg, Florida",
+      "link": "https://www.atlasobscura.com/places/comfort-station-one",
       "date": "Wed, 30 Dec 2026 16:46:00 -0500",
-      "summary": "The Kinder Downfall path, which leads to the highest point in Derbyshire, England, passes by (in dry weather sometimes directly up) a 30 m rock step which is, in terms of water volume, usually a tiny waterfall. In wet weather it not only becomes an impressive ",
-      "source": "atlas-obscura",
-      "sourceLabel": {
-        "en": "Atlas Obscura",
-        "ko": "아틀라스 옵스큐라"
-      }
-    },
-    {
-      "title": "Robert Rowley's Art Deco Tram Stop Shelters in Leicester, England",
-      "link": "https://www.atlasobscura.com/places/robert-rowleys-art-deco-tram-stops",
-      "date": "Wed, 30 Dec 2026 16:46:00 -0500",
-      "summary": "Robert Rowley was a hosiery magnate from the city of Leicester, one of the UK's major knitting towns. He had several factories and shops (forming the third largest knitting company in Leicester, a city built on mechanised knitting). He donated these five attra",
+      "summary": "When it comes to public amenities in support of boosting tourism, St. Petersburg doesn't always get it right (cough, green bench controversy, cough), but when it does, the results can be spectacular. Such is the case with Comfort Station One—the city's first p",
       "source": "atlas-obscura",
       "sourceLabel": {
         "en": "Atlas Obscura",
